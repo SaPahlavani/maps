@@ -1,0 +1,1087 @@
+{
+    "ناحیه4": [
+        {
+            "school_code": 50400103,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "پویندگان",
+            "longitude": 59.5519602530066,
+            "latitude": 36.32547280902931,
+            "cources": [
+                "تعمیر موتور و برق خودرو",
+                "گرافیک",
+                "نقشه کشی ساختمان"
+            ],
+            "code": [
+                "91231",
+                "021140",
+                "61841"
+            ],
+            "technical_or_vocational": "کاردانش",
+            "technical_or_vocational_code": "T0",
+            "gender_specific": "پسرانه",
+            "gender_specific_code": "G0",
+            "public_or_private": "غیردولتی",
+            "public_or_private_code": "P0",
+            "address": "بلوار فردوسی، بین چهار راه مهدی و رسالت",
+            "tel": "5137636147",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.32547280902931&lng=59.5519602530066",
+            "capacities": [
+                20,
+                16,
+                20
+            ]
+        },
+        {
+            "school_code": 50420402,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "شهید آقاسی زاده",
+            "longitude": 59.61643859656312,
+            "latitude": 36.32790179970198,
+            "cources": [
+                "الکتروتکنیک",
+                "چاپ",
+                "ساختمان",
+                "شبکه و نرم افزار رایانه",
+                "معماری داخلی",
+                "مکانیک خودرو"
+            ],
+            "code": [
+                "071310",
+                "021150",
+                "073210",
+                "068810",
+                "073110",
+                "071610"
+            ],
+            "technical_or_vocational": "فنی و حرفه ای",
+            "technical_or_vocational_code": "T1",
+            "gender_specific": "پسرانه",
+            "gender_specific_code": "G0",
+            "public_or_private": "دولتی",
+            "public_or_private_code": "P1",
+            "address": "آیت الله عبادی104،ایثارگران10",
+            "tel": "5137332555",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.327901799701976&lng=59.61643859656312",
+            "capacities": [
+                32,
+                32,
+                32,
+                22,
+                32,
+                32
+            ]
+        },
+        {
+            "school_code": 50460207,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "شهدای شرکت برق",
+            "longitude": 59.57218219276827,
+            "latitude": 36.32113151815487,
+            "cources": [
+                "حسابداری",
+                "شبکه و نرم افزار رایانه",
+                "گرافیک",
+                "مدیریت آشپزی و قنادی",
+                "مدیریت و برنامه ریزی امور خانواده"
+            ],
+            "code": [
+                "041110",
+                "068810",
+                "021140",
+                "62241",
+                "94101"
+            ],
+            "technical_or_vocational": "کاردانش",
+            "technical_or_vocational_code": "T0",
+            "gender_specific": "دخترانه",
+            "gender_specific_code": "G1",
+            "public_or_private": "دولتی",
+            "public_or_private_code": "P1",
+            "address": "فردوسی2، نوربخش21",
+            "tel": "5137652863",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.32113151815487&lng=59.57218219276827",
+            "capacities": [
+                22,
+                22,
+                22,
+                32,
+                22
+            ]
+        },
+        {
+            "school_code": 50460503,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "شهید رثائی",
+            "longitude": 59.56509,
+            "latitude": 36.314553,
+            "cources": [
+                "الکترونیک",
+                "حسابداری",
+                "شبکه و نرم افزار رایانه"
+            ],
+            "code": [
+                "071410",
+                "041110",
+                "068810"
+            ],
+            "technical_or_vocational": "فنی و حرفه ای",
+            "technical_or_vocational_code": "T1",
+            "gender_specific": "پسرانه",
+            "gender_specific_code": "G0",
+            "public_or_private": "دولتی",
+            "public_or_private_code": "P1",
+            "address": "دستغیب35، بیستون5",
+            "tel": "5137663181",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.314553&lng=59.56509",
+            "capacities": [
+                48,
+                64,
+                64
+            ]
+        },
+        {
+            "school_code": 50461304,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "شهدای فلسطینی",
+            "longitude": 59.6100549840808,
+            "latitude": 36.31274174488868,
+            "cources": [
+                "طراحی و نقاشی فرش",
+                "طلا و جواهرسازی",
+                "مدیریت و برنامه ریزی امور خانواده",
+                "هنر فرش"
+            ],
+            "code": [
+                "98691",
+                "93141",
+                "94101",
+                "93142"
+            ],
+            "technical_or_vocational": "کاردانش",
+            "technical_or_vocational_code": "T0",
+            "gender_specific": "دخترانه",
+            "gender_specific_code": "G1",
+            "public_or_private": "دولتی",
+            "public_or_private_code": "P1",
+            "address": "کامیاب 60،عزیزی 13",
+            "tel": "5137277292",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.31274174488868&lng=59.6100549840808",
+            "capacities": [
+                20,
+                32,
+                30,
+                22
+            ]
+        },
+        {
+            "school_code": 50464204,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "ابوریحان بیرونی",
+            "longitude": 59.55879031122915,
+            "latitude": 36.32847855927789,
+            "cources": [
+                "تعمیر تلفن های رومیزی و همراه"
+            ],
+            "code": [
+                "91112"
+            ],
+            "technical_or_vocational": "کاردانش",
+            "technical_or_vocational_code": "T0",
+            "gender_specific": "پسرانه",
+            "gender_specific_code": "G0",
+            "public_or_private": "دولتی",
+            "public_or_private_code": "P1",
+            "address": "بلوار فردوسی خیابان ثمانه بین ثمانه 14 و 16",
+            "tel": "5137642994",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.32847855927789&lng=59.55879031122915",
+            "capacities": [
+                24
+            ]
+        },
+        {
+            "school_code": 50464301,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "شهیدچراغچی",
+            "longitude": 59.60208870494841,
+            "latitude": 36.30006789318076,
+            "cources": [
+                "تراش سنگ های قیمتی",
+                "طلا و جواهرسازی",
+                "نقاشی"
+            ],
+            "code": [
+                "98471",
+                "93141",
+                "021310"
+            ],
+            "technical_or_vocational": "کاردانش",
+            "technical_or_vocational_code": "T0",
+            "gender_specific": "پسرانه",
+            "gender_specific_code": "G0",
+            "public_or_private": "دولتی",
+            "public_or_private_code": "P1",
+            "address": "توحید 6،نیش توحید 6/3",
+            "tel": "5137295577",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.30006789318076&lng=59.602088704948414",
+            "capacities": [
+                22,
+                22,
+                18
+            ]
+        },
+        {
+            "school_code": 50471501,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "عباس صیرفی",
+            "longitude": 59.58499242297341,
+            "latitude": 36.32965436077674,
+            "cources": [
+                "تذهيب و تشعير",
+                "سراجی-کیف",
+                "عکاسی",
+                "گرافیک",
+                "نقاشی"
+            ],
+            "code": [
+                "0",
+                "93151",
+                "021110",
+                "021140",
+                "021310"
+            ],
+            "technical_or_vocational": "کاردانش",
+            "technical_or_vocational_code": "T0",
+            "gender_specific": "دخترانه",
+            "gender_specific_code": "G1",
+            "public_or_private": "دولتی",
+            "public_or_private_code": "P1",
+            "address": "حرعاملی 65 (شفا 9)",
+            "tel": "5137122018",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.32965436077674&lng=59.58499242297341",
+            "capacities": [
+                20,
+                20,
+                24,
+                26,
+                24
+            ]
+        },
+        {
+            "school_code": 50475001,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "بهار",
+            "longitude": 59.55172014188923,
+            "latitude": 36.33235514586879,
+            "cources": [
+                "نقشه کشی ساختمان"
+            ],
+            "code": [
+                "61841"
+            ],
+            "technical_or_vocational": "کاردانش",
+            "technical_or_vocational_code": "T0",
+            "gender_specific": "دخترانه",
+            "gender_specific_code": "G1",
+            "public_or_private": "غیردولتی",
+            "public_or_private_code": "P0",
+            "address": "فرامرز 13،نبش رسالت 27",
+            "tel": "5137687510",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.33235514586879&lng=59.551720141889234",
+            "capacities": [
+                17
+            ]
+        },
+        {
+            "school_code": 50476003,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "پیشتازان علم",
+            "longitude": 59.55881326428153,
+            "latitude": 36.32360972547142,
+            "cources": [
+                "الکتروتکنیک - برق صنعتی",
+                "شبکه و نرم افزار رایانه"
+            ],
+            "code": [
+                "071311",
+                "068810"
+            ],
+            "technical_or_vocational": "کاردانش",
+            "technical_or_vocational_code": "T0",
+            "gender_specific": "پسرانه",
+            "gender_specific_code": "G0",
+            "public_or_private": "غیردولتی",
+            "public_or_private_code": "P0",
+            "address": "بلوار سجاد، بهار ۱۷،ابن سینا ۶، بنفشه ۲",
+            "tel": "5137682771",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.32360972547142&lng=59.55881326428153",
+            "capacities": [
+                20,
+                36
+            ]
+        },
+        {
+            "school_code": 50481307,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "شهدای شرکت برق",
+            "longitude": 59.55415226567354,
+            "latitude": 36.34171207682964,
+            "cources": [
+                "الکتروتکنیک - برق صنعتی",
+                "گرافیک",
+                "مکانیک خودرو - موتور و برق"
+            ],
+            "code": [
+                "071311",
+                "021140",
+                "071611"
+            ],
+            "technical_or_vocational": "کاردانش",
+            "technical_or_vocational_code": "T0",
+            "gender_specific": "پسرانه",
+            "gender_specific_code": "G0",
+            "public_or_private": "دولتی",
+            "public_or_private_code": "P1",
+            "address": "بلوار ساجدی7،فتح 9",
+            "tel": "5136042600",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.34171207682964&lng=59.554152265673544",
+            "capacities": [
+                32,
+                32,
+                32
+            ]
+        },
+        {
+            "school_code": 80016367,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "مهرآوران",
+            "longitude": 59.56888295698812,
+            "latitude": 36.34311666705148,
+            "cources": [
+                "شبکه و نرم افزار رایانه",
+                "گرافیک",
+                "هتلداری"
+            ],
+            "code": [
+                "068810",
+                "021140",
+                "61741"
+            ],
+            "technical_or_vocational": "کاردانش",
+            "technical_or_vocational_code": "T0",
+            "gender_specific": "پسرانه",
+            "gender_specific_code": "G0",
+            "public_or_private": "دولتی",
+            "public_or_private_code": "P1",
+            "address": "توس10،نبش بلوار کارگر",
+            "tel": "51",
+            "Info": "عصر",
+            "neshanLink": "https://nshn.ir/?lat=36.34311666705148&lng=59.56888295698812",
+            "capacities": [
+                32,
+                22,
+                22
+            ]
+        },
+        {
+            "school_code": 80016367,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "شهید جواد قدیری نغندری",
+            "longitude": 59.59454585273009,
+            "latitude": 36.30565403645012,
+            "cources": [
+                "شبکه و نرم افزار رایانه",
+                "گرافیک",
+                "هتلداری"
+            ],
+            "code": [
+                "068810",
+                "021140",
+                "61741"
+            ],
+            "technical_or_vocational": "کاردانش",
+            "technical_or_vocational_code": "T0",
+            "gender_specific": "پسرانه",
+            "gender_specific_code": "G0",
+            "public_or_private": "دولتی",
+            "public_or_private_code": "P1",
+            "address": "نبش مطهری جنوبی 24",
+            "tel": "9157885090",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.30565403645012&lng=59.594545852730086",
+            "capacities": [
+                32,
+                22,
+                22
+            ]
+        },
+        {
+            "school_code": 80046753,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "هوش مصنوعی",
+            "longitude": 59.555895,
+            "latitude": 36.321913,
+            "cources": [
+                "شبکه و نرم افزار رایانه"
+            ],
+            "code": [
+                "068810"
+            ],
+            "technical_or_vocational": "فنی و حرفه ای",
+            "technical_or_vocational_code": "T1",
+            "gender_specific": "پسرانه",
+            "gender_specific_code": "G0",
+            "public_or_private": "غیردولتی",
+            "public_or_private_code": "P0",
+            "address": "بلوار سجاد، بهارستان 11",
+            "tel": "5137608429",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.321913&lng=59.555895",
+            "capacities": [
+                65
+            ]
+        },
+        {
+            "school_code": 80060530,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "امام حسن عسکری",
+            "longitude": 59.59335,
+            "latitude": 36.333004,
+            "cources": [
+                "الکتروتکنیک",
+                "تأسیسات مکانیکی",
+                "شبکه و نرم افزار رایانه",
+                "صنایع چوب و مبلمان",
+                "صنایع شیمیایی",
+                "صنایع فلزی",
+                "ماشین ابزار",
+                "متالوژی",
+                "مکاترونیک",
+                "مکانیک خودرو"
+            ],
+            "code": [
+                "071310",
+                "071340",
+                "068810",
+                "072220",
+                "071110",
+                "071530",
+                "071510",
+                "071520",
+                "78810",
+                "071610"
+            ],
+            "technical_or_vocational": "فنی و حرفه ای",
+            "technical_or_vocational_code": "T1",
+            "gender_specific": "پسرانه",
+            "gender_specific_code": "G0",
+            "public_or_private": "دولتی",
+            "public_or_private_code": "P1",
+            "address": "انتهای شفا 22 (موسوی قوچانی 35)",
+            "tel": "5137537341",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.333004&lng=59.59335",
+            "capacities": [
+                32,
+                22,
+                22,
+                32,
+                22,
+                22,
+                32,
+                22,
+                22,
+                64
+            ]
+        },
+        {
+            "school_code": 80060597,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "آیت الله سعیدی",
+            "longitude": 59.55359388550292,
+            "latitude": 36.32880903064961,
+            "cources": [
+                "شبکه و نرم افزار رایانه"
+            ],
+            "code": [
+                "068810"
+            ],
+            "technical_or_vocational": "فنی و حرفه ای",
+            "technical_or_vocational_code": "T1",
+            "gender_specific": "پسرانه",
+            "gender_specific_code": "G0",
+            "public_or_private": "دولتی",
+            "public_or_private_code": "P1",
+            "address": "بلوار فردوسی، مهدی 14",
+            "tel": "51",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.32880903064961&lng=59.55359388550292",
+            "capacities": [
+                64
+            ]
+        },
+        {
+            "school_code": 80061348,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "ترمه",
+            "longitude": 59.586437,
+            "latitude": 36.314496,
+            "cources": [
+                "حسابداری",
+                "شبکه و نرم افزار رایانه",
+                "طراحی و دوخت"
+            ],
+            "code": [
+                "041110",
+                "068810",
+                "072320"
+            ],
+            "technical_or_vocational": "فنی و حرفه ای",
+            "technical_or_vocational_code": "T1",
+            "gender_specific": "دخترانه",
+            "gender_specific_code": "G1",
+            "public_or_private": "دولتی",
+            "public_or_private_code": "P1",
+            "address": "کلاهدوز 47 روبروی شهید منفرد7",
+            "tel": "51",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.314496&lng=59.586437",
+            "capacities": [
+                22,
+                22,
+                22
+            ]
+        },
+        {
+            "school_code": 80061717,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "جویا",
+            "longitude": 59.581902,
+            "latitude": 36.304465,
+            "cources": [
+                "امور اداری",
+                "شبکه و نرم افزار رایانه"
+            ],
+            "code": [
+                "94201",
+                "068810"
+            ],
+            "technical_or_vocational": "کاردانش",
+            "technical_or_vocational_code": "T0",
+            "gender_specific": "پسرانه",
+            "gender_specific_code": "G0",
+            "public_or_private": "غیردولتی",
+            "public_or_private_code": "P0",
+            "address": "بین آبکوه 16 و 18",
+            "tel": "5137291171",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.304465&lng=59.581902",
+            "capacities": [
+                5,
+                5
+            ]
+        },
+        {
+            "school_code": 80062532,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "هنرایران",
+            "longitude": 59.5416081,
+            "latitude": 36.3169711,
+            "cources": [
+                "طراحی و دوخت",
+                "گرافیک",
+                "معماری داخلی"
+            ],
+            "code": [
+                "072320",
+                "021140",
+                "073110"
+            ],
+            "technical_or_vocational": "فنی و حرفه ای",
+            "technical_or_vocational_code": "T1",
+            "gender_specific": "دخترانه",
+            "gender_specific_code": "G1",
+            "public_or_private": "غیردولتی",
+            "public_or_private_code": "P0",
+            "address": "نبش آزادی 5",
+            "tel": "5136048727",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.3169711&lng=59.5416081",
+            "capacities": [
+                23,
+                18,
+                13
+            ]
+        },
+        {
+            "school_code": 80064395,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "رکاد",
+            "longitude": 59.57869447782552,
+            "latitude": 36.31597613454814,
+            "cources": [
+                "شبکه و نرم افزار رایانه"
+            ],
+            "code": [
+                "068810"
+            ],
+            "technical_or_vocational": "فنی و حرفه ای",
+            "technical_or_vocational_code": "T1",
+            "gender_specific": "دخترانه",
+            "gender_specific_code": "G1",
+            "public_or_private": "غیردولتی",
+            "public_or_private_code": "P0",
+            "address": "فرامرز عباسی 54، پلاک 21",
+            "tel": "51",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.315976134548144&lng=59.578694477825515",
+            "capacities": [
+                30
+            ]
+        },
+        {
+            "school_code": 95088609,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "محمد مقدس",
+            "longitude": 59.603977,
+            "latitude": 36.323649,
+            "cources": [
+                "شبکه و نرم افزار رایانه",
+                "گرافیک",
+                "نقشه کشی ساختمان"
+            ],
+            "code": [
+                "068810",
+                "021140",
+                "61841"
+            ],
+            "technical_or_vocational": "کاردانش",
+            "technical_or_vocational_code": "T0",
+            "gender_specific": "دخترانه",
+            "gender_specific_code": "G1",
+            "public_or_private": "دولتی",
+            "public_or_private_code": "P1",
+            "address": "عبدالمطلب11،لاله7",
+            "tel": "5137528570",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.323649&lng=59.603977",
+            "capacities": [
+                24,
+                24,
+                24
+            ]
+        },
+        {
+            "school_code": 95124532,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "نگرش هنر",
+            "longitude": 59.574279,
+            "latitude": 36.306923,
+            "cources": [
+                "خیاطی لباس شب و عروس",
+                "گرافیک",
+                "نقشه کشی ساختمان"
+            ],
+            "code": [
+                "93154",
+                "021140",
+                "61841"
+            ],
+            "technical_or_vocational": "کاردانش",
+            "technical_or_vocational_code": "T0",
+            "gender_specific": "دخترانه",
+            "gender_specific_code": "G1",
+            "public_or_private": "غیردولتی",
+            "public_or_private_code": "P0",
+            "address": "آبکوه 26",
+            "tel": "5138415148",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.306923&lng=59.574279",
+            "capacities": [
+                6,
+                8,
+                4
+            ]
+        },
+        {
+            "school_code": 96045490,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "شهید فرازی (علوی)",
+            "longitude": 59.564180374146,
+            "latitude": 36.342689677961,
+            "cources": [
+                "تربیت بدنی"
+            ],
+            "code": [
+                "101410"
+            ],
+            "technical_or_vocational": "فنی و حرفه ای",
+            "technical_or_vocational_code": "T1",
+            "gender_specific": "پسرانه",
+            "gender_specific_code": "G0",
+            "public_or_private": "دولتی",
+            "public_or_private_code": "P1",
+            "address": "بلوار ساجدی جنب سالن مروج",
+            "tel": "5137610999",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.342689677961&lng=59.564180374146",
+            "capacities": [
+                72
+            ]
+        },
+        {
+            "school_code": 96069065,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "مریم مودی",
+            "longitude": 59.549834,
+            "latitude": 36.311858,
+            "cources": [
+                "پویانمایی (انیمیشن)",
+                "طراحی و دوخت",
+                "گرافیک",
+                "معماری داخلی"
+            ],
+            "code": [
+                "021130",
+                "072320",
+                "021140",
+                "073110"
+            ],
+            "technical_or_vocational": "فنی و حرفه ای",
+            "technical_or_vocational_code": "T1",
+            "gender_specific": "دخترانه",
+            "gender_specific_code": "G1",
+            "public_or_private": "غیردولتی",
+            "public_or_private_code": "P0",
+            "address": "بین بزرگمهر جنوبی 5و 7",
+            "tel": "5137619288",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.311858&lng=59.549834",
+            "capacities": [
+                10,
+                17,
+                15,
+                23
+            ]
+        },
+        {
+            "school_code": 96084728,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "زنده یاد عذرا نورموسوی(فاضله)",
+            "longitude": 59.548557,
+            "latitude": 36.336839,
+            "cources": [
+                "تربیت بدنی"
+            ],
+            "code": [
+                "101410"
+            ],
+            "technical_or_vocational": "فنی و حرفه ای",
+            "technical_or_vocational_code": "T1",
+            "gender_specific": "دخترانه",
+            "gender_specific_code": "G1",
+            "public_or_private": "دولتی",
+            "public_or_private_code": "P1",
+            "address": "شهید فرامرز عباسی36 ، انتهای شهید سادات 6",
+            "tel": "5136074340",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.336839&lng=59.548557",
+            "capacities": [
+                96
+            ]
+        },
+        {
+            "school_code": 96084732,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "شهید فکری",
+            "longitude": 59.620881,
+            "latitude": 36.325092,
+            "cources": [
+                "تربیت كودک",
+                "حسابداری",
+                "شبکه و نرم افزار رایانه",
+                "طراحی و دوخت"
+            ],
+            "code": [
+                "092210",
+                "041110",
+                "068810",
+                "072320"
+            ],
+            "technical_or_vocational": "فنی و حرفه ای",
+            "technical_or_vocational_code": "T1",
+            "gender_specific": "دخترانه",
+            "gender_specific_code": "G1",
+            "public_or_private": "دولتی",
+            "public_or_private_code": "P1",
+            "address": "آیت الله عبادی104،ایثارگران2،نبش مدنی5",
+            "tel": "5137334666",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.325092&lng=59.620881",
+            "capacities": [
+                44,
+                32,
+                32,
+                32
+            ]
+        },
+        {
+            "school_code": 96085455,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "عالمه",
+            "longitude": 59.561759,
+            "latitude": 36.345195,
+            "cources": [
+                "شبکه و نرم افزار رایانه",
+                "طراحی و دوخت",
+                "گرافیک",
+                "نقاشی"
+            ],
+            "code": [
+                "068810",
+                "072320",
+                "021140",
+                "021310"
+            ],
+            "technical_or_vocational": "فنی و حرفه ای",
+            "technical_or_vocational_code": "T1",
+            "gender_specific": "دخترانه",
+            "gender_specific_code": "G1",
+            "public_or_private": "دولتی",
+            "public_or_private_code": "P1",
+            "address": "ساجدی 3،بین فخر 4و 6",
+            "tel": "5137624040",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.345195&lng=59.561759",
+            "capacities": [
+                30,
+                30,
+                30,
+                30
+            ]
+        },
+        {
+            "school_code": 96085634,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "کارآفرینان",
+            "longitude": 59.5519602530066,
+            "latitude": 36.32547280902931,
+            "cources": [
+                "حسابداری",
+                "شبکه و نرم افزار رایانه"
+            ],
+            "code": [
+                "041110",
+                "068810"
+            ],
+            "technical_or_vocational": "فنی و حرفه ای",
+            "technical_or_vocational_code": "T1",
+            "gender_specific": "پسرانه",
+            "gender_specific_code": "G0",
+            "public_or_private": "غیردولتی",
+            "public_or_private_code": "P0",
+            "address": "بلوار فردوسی بین مهدی و فرامرزعباسی",
+            "tel": "5137687936",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.32547280902931&lng=59.5519602530066",
+            "capacities": [
+                17,
+                32
+            ]
+        },
+        {
+            "school_code": 96085810,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "نمونه دولتی شهید مطهری",
+            "longitude": 59.606108,
+            "latitude": 36.31537,
+            "cources": [
+                "شبکه و نرم افزار رایانه",
+                "صنایع غذایی - فرآورده های غلات",
+                "طراحی و دوخت",
+                "گرافیک",
+                "معماری داخلی"
+            ],
+            "code": [
+                "068810",
+                "072110",
+                "072320",
+                "021140",
+                "073110"
+            ],
+            "technical_or_vocational": "فنی و حرفه ای",
+            "technical_or_vocational_code": "T1",
+            "gender_specific": "دخترانه",
+            "gender_specific_code": "G1",
+            "public_or_private": "دولتی",
+            "public_or_private_code": "P1",
+            "address": "نبش مطهری شمالی 36",
+            "tel": "5137248331",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.31537&lng=59.606108",
+            "capacities": [
+                32,
+                15,
+                32,
+                22,
+                22
+            ]
+        },
+        {
+            "school_code": 96091730,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "دکتر عالیه ترابی زاده",
+            "longitude": 59.58550740709823,
+            "latitude": 36.32991366185655,
+            "cources": [
+                "امور باغی - گیاهان زینتی و فضای سبز",
+                "نان و شیرینی و شکلات"
+            ],
+            "code": [
+                "081211",
+                "92173"
+            ],
+            "technical_or_vocational": "کاردانش",
+            "technical_or_vocational_code": "T0",
+            "gender_specific": "دخترانه",
+            "gender_specific_code": "G1",
+            "public_or_private": "دولتی",
+            "public_or_private_code": "P1",
+            "address": "حرعاملی ۶۵،روبروی فتح المبین",
+            "tel": "5137122014",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.32991366185655&lng=59.58550740709823",
+            "capacities": [
+                32,
+                22
+            ]
+        },
+        {
+            "school_code": 96102046,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "رکاد",
+            "longitude": 59.57869447782552,
+            "latitude": 36.31597613454814,
+            "cources": [
+                "شبکه و نرم افزار رایانه"
+            ],
+            "code": [
+                "068810"
+            ],
+            "technical_or_vocational": "کاردانش",
+            "technical_or_vocational_code": "T0",
+            "gender_specific": "پسرانه",
+            "gender_specific_code": "G0",
+            "public_or_private": "غیردولتی",
+            "public_or_private_code": "P0",
+            "address": "بین قاضی طباطبایی 3و 5",
+            "tel": "5137269700",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.315976134548144&lng=59.578694477825515",
+            "capacities": [
+                30
+            ]
+        },
+        {
+            "school_code": 96106024,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "کارآمدان",
+            "longitude": 59.57188434907135,
+            "latitude": 36.30778493071693,
+            "cources": [
+                "امور اداری",
+                "شبکه و نرم افزار رایانه",
+                "طلا و جواهرسازی"
+            ],
+            "code": [
+                "94201",
+                "068810",
+                "93141"
+            ],
+            "technical_or_vocational": "کاردانش",
+            "technical_or_vocational_code": "T0",
+            "gender_specific": "پسرانه",
+            "gender_specific_code": "G0",
+            "public_or_private": "غیردولتی",
+            "public_or_private_code": "P0",
+            "address": "میدان راهنمایی، نرسیده به شهید دستغیب2",
+            "tel": "5138419229",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.307784930716934&lng=59.57188434907135",
+            "capacities": [
+                8,
+                7,
+                20
+            ]
+        },
+        {
+            "school_code": 96124428,
+            "district": "4",
+            "districtN": "ناحیه4",
+            "school_name": "فاطمه الزهرا(س)",
+            "longitude": 59.58633352748273,
+            "latitude": 36.31891853834916,
+            "cources": [
+                "شبکه و نرم افزار رایانه"
+            ],
+            "code": [
+                "068810"
+            ],
+            "technical_or_vocational": "کاردانش",
+            "technical_or_vocational_code": "T0",
+            "gender_specific": "دخترانه",
+            "gender_specific_code": "G1",
+            "public_or_private": "دولتی",
+            "public_or_private_code": "P1",
+            "address": "قرنی 41،واحدی مقدم 6",
+            "tel": "5137125118",
+            "Info": "صبح",
+            "neshanLink": "https://nshn.ir/?lat=36.31891853834916&lng=59.58633352748273",
+            "capacities": [
+                30
+            ]
+        }
+    ]
+}
